@@ -1,0 +1,31 @@
+%PDF-1.4
+1 0 obj
+<< /Type /Catalog /Pages 2 0 R >>
+endobj
+2 0 obj
+<< /Type /Pages /Kids [3 0 R] /Count 1 >>
+endobj
+3 0 obj
+<< /Type /Page /Parent 2 0 R /MediaBox [0 0 595 842] /Contents 4 0 R /Resources << /Font << /F1 5 0 R >> >> >>
+endobj
+4 0 obj
+<< /Length 1966 >>
+stream
+BT /F1 14 Tf 50 800 Td (Guia de Tor en castellano) Tj 0 -18 Td () Tj 0 -18 Td (Navegacion anonima con Tor Browser) Tj 0 -18 Td () Tj 0 -18 Td (Que es Tor) Tj 0 -18 Td (Tor \(The Onion Router\) es una red y un navegador para navegar) Tj 0 -18 Td (con mas privacidad. Oculta tu IP y cifra tu trafico pasandolo) Tj 0 -18 Td (por tres nodos: entrada, intermedio y salida. Asi, las webs no) Tj 0 -18 Td (ven tu IP y tu proveedor de internet no ve que sitios visitas.) Tj 0 -18 Td () Tj 0 -18 Td (Para que sirve) Tj 0 -18 Td (Para proteger tu privacidad, evitar rastreo entre sitios y) Tj 0 -18 Td (acceder a servicios .onion. Usarlo en Espana es legal; lo) Tj 0 -18 Td (ilegal es lo que se haga con el, igual que fuera de Tor.) Tj 0 -18 Td () Tj 0 -18 Td (Como empezar) Tj 0 -18 Td (1. Descarga Tor Browser solo desde torproject.org.) Tj 0 -18 Td (2. Instalalo en tu Mac o PC.) Tj 0 -18 Td (3. Abrelo y pulsa Conectar.) Tj 0 -18 Td (4. Navega como en un navegador normal, pero mas lento.) Tj 0 -18 Td (En iPhone no hay Tor oficial: el Proyecto Tor recomienda) Tj 0 -18 Td (Onion Browser.) Tj 0 -18 Td () Tj 0 -18 Td (Consejos de seguridad) Tj 0 -18 Td (No inicies sesion con tus cuentas personales si buscas) Tj 0 -18 Td (anonimato. No descargues archivos de sitios desconocidos.) Tj 0 -18 Td (Manten Tor actualizado. No instales extensiones. Si un sitio) Tj 0 -18 Td (te pide datos personales, Tor no te protege de lo que tu) Tj 0 -18 Td (mismo entregas.) Tj 0 -18 Td () Tj 0 -18 Td (Que no hace) Tj 0 -18 Td (Tor no es un antivirus y no te hace invisible. Tu proveedor) Tj 0 -18 Td (puede ver que usas Tor, aunque no que visitas. Algunos) Tj 0 -18 Td (sitios bloquean Tor o piden mas captchas.) Tj 0 -18 Td () Tj 0 -18 Td (OSINT y Tor) Tj 0 -18 Td (Para OSINT sirve para consultar fuentes publicas sin exponer) Tj 0 -18 Td (tu IP, pero recuerda: la informacion publica se consulta, no) Tj 0 -18 Td (se entra en cuentas o dispositivos ajenos sin permiso.) Tj 0 -18 Td ET
+endstream
+endobj
+5 0 obj
+<< /Type /Font /Subtype /Type1 /BaseFont /Helvetica >>
+endobj
+xref
+0 6
+0000000000 65535 f 
+0000000009 00000 n 
+0000000058 00000 n 
+0000000115 00000 n 
+0000000241 00000 n 
+0000002259 00000 n 
+trailer << /Size 6 /Root 1 0 R >>
+startxref
+2329
+%%EOF
