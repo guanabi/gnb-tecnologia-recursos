@@ -1,0 +1,25 @@
+name: Mover archivos Epstein temporal
+on: workflow_dispatch
+permissions:
+  contents: write
+jobs:
+  mover:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+        with:
+          fetch-depth: 0
+      - name: Restaurar y mover archivos
+        run: |
+          set -e
+          git config user.name "guanabi"
+          git config user.email "guanabi@users.noreply.github.com"
+          mkdir -p Epstein
+          git show 325635146b4923123ba936797c8ce8316276b7a0:epstein-investigacion-fbi.pdf > Epstein/epstein-investigacion-fbi.pdf
+          test "$(stat -c%s Epstein/epstein-investigacion-fbi.pdf)" -gt 1000000
+          git mv epstein-espanol-nueva-news.pdf Epstein/epstein-espanol-nueva-news.pdf
+          git mv epstein-espanol-litoralpress.pdf Epstein/epstein-espanol-litoralpress.pdf
+          ls -l Epstein
+          git add Epstein/epstein-investigacion-fbi.pdf
+          git commit -m "Mover archivos de Epstein a la carpeta Epstein"
+          git push
