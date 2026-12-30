@@ -1,6 +1,6 @@
 # GNB Tecnología — Recursos
 
-![GNB Tecnología](gnb-collage.webp)
+![GNB Tecnología](gnb-collage-5.webp)
 
 ![Utilidades y Juegos](utilidades-herramientas-gnb.webp)
 
