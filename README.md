@@ -2,6 +2,8 @@
 
 ![GNB Tecnología](gnb-collage.webp)
 
+![Utilidades y Juegos](utilidades-gnb.webp)
+
 Libros y recursos gratuitos en castellano de **GNB Tecnología**: ciberseguridad, OSINT, inteligencia artificial y hacking.
 
 ## 📚 Carpetas
@@ -10,12 +12,9 @@ Libros y recursos gratuitos en castellano de **GNB Tecnología**: ciberseguridad
 - [🕵️ OSINT en castellano](OSINT-en-castellano) — 17 libros y guías OSINT
 - [💻 Hacking en castellano](Hacking-en-castellano) — hacking ético y skills de Claude traducidas
 - [🛡️ Ciberseguridad en castellano](Ciberseguridad-en-castellano) — 14 libros de ciberseguridad
-- [📖 Libros interesantes](Libros-interesantes) — Tor y anonimato
-- [🗂️ Archivos Epstein](Epstein)
+- [🕵️ Archivos Epstein](Archivos-Epstein) — documentos del caso Epstein
+- [🎮 Utilidades y juegos](Utilidades-y-juegos) — Linux, redes, Proxmox y gaming
 
-## 🔗 Síguenos
+📺 **YouTube**: [@GNBTecnología](https://www.youtube.com/@GNBTecnología)
 
-- X: [@gnbtecnologia](https://x.com/gnbtecnologia)
-- Twitch: [GnBPlay](https://www.twitch.tv/gnbplay)
-
-Todo el material es gratuito y de libre distribución según la licencia de cada obra.
+🐦 **X**: [@gnbtecnologia](https://x.com/gnbtecnologia)
