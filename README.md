@@ -2,7 +2,7 @@
 
 ![GNB Tecnología](gnb-collage.webp)
 
-![Utilidades y Juegos](utilidades-gnb.webp)
+![Utilidades y Juegos](utilidades-herramientas-gnb.webp)
 
 Libros y recursos gratuitos en castellano de **GNB Tecnología**: ciberseguridad, OSINT, inteligencia artificial y hacking.
 
